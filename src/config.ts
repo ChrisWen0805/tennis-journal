@@ -2,7 +2,7 @@
  * The only setting you need to fill in: the "Application (client) ID" of your
  * app registration (see README, step 2). It is not a secret.
  */
-export const CLIENT_ID = "PASTE-YOUR-CLIENT-ID-HERE";
+export const CLIENT_ID = "8c9b614f-a582-4bc6-8a3a-c138230a13af";
 
 /** Personal Microsoft accounts (outlook.com, hotmail.com, live.com …). */
 export const AUTHORITY = "https://login.microsoftonline.com/consumers";
